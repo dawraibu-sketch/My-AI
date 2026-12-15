@@ -1,5 +1,6 @@
 def classify_intent(message):
     message = message.lower().strip()
+    message = message.rstrip(".,!?;:")
 
     if message in ["hello", "hi", "hey"]:
         return "greeting"
